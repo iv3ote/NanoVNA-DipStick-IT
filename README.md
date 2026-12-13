@@ -16,6 +16,23 @@ per NanoVNA-H con display da 2,8 pollici.
 - Selezione metri e piedi
 - Schermata informazioni con bandiera italiana
 
+
+## Schermate della versione italiana
+
+Fotografie reali del NanoVNA-H con firmware DipStick Lite 0.16 IT - IV3OTE.
+
+| Menu principale | Taratura | Grafico ROS |
+|---|---|---|
+| ![Menu](doc/it/menu.jpg) | ![Taratura](doc/it/taratura.jpg) | ![ROS](doc/it/ros.jpg) |
+
+| Carta Smith | Panoramica HF | Test cavo |
+|---|---|---|
+| ![Smith](doc/it/smith.jpg) | ![HF](doc/it/hf.jpg) | ![Cavo](doc/it/cavo.jpg) |
+
+| Test coassiale | Impostazioni | Informazioni |
+|---|---|---|
+| ![Coassiale](doc/it/coassiale.jpg) | ![Impostazioni](doc/it/impostazioni.jpg) | ![Informazioni](doc/it/informazioni.jpg) |
+
 ## Compatibilità
 
 Versione sperimentale v06, compilata per
